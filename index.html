@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PI - APELLIDO1 APELLIDO2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>PI - Cardenas Castillo</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#conexion">Física + Química</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#concepto">Concepto</a>
+      <a href="#reflexion">Reflexión</a>
+      <a href="contenido.html">Contenido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h2>Los procesos físicos y químicos que permiten a un panel solar transformar la energía solar en electricidad.</h2>
+
+      <p>
+        Esta página principal presenta el tema elegido y conecta con una segunda página
+        llamada contenido.html, donde se amplía la información investigada.
+      </p>
+
+      <div class="question">
+        <strong>El silicio libera electrones al recibir luz.:</strong>
+        ¿Cómo transforma un panel solar la energía solar en electricidad?
+      </div>
+
+      <button onclick="irAContenido()">Ir a la página de contenido</button>
+    </section>
+
+    <section id="conexion">
+      <h2>Conexión entre Física y Química</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Idea de Física</h3>
+          <p>
+            Este tema se relaciona con la energía y la electricidad porque los paneles solares transforman la energía de la luz del Sol en energía eléctrica mediante el efecto fotovoltaico. La luz hace que los electrones del silicio se muevan, generando una corriente eléctrica. También se relaciona con el calor y la temperatura, ya que el rendimiento de los paneles puede cambiar cuando aumenta la temperatura del ambiente.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Idea de Química</h3>
+          <p>
+            Este tema se relaciona con los materiales y las sustancias porque los paneles solares están fabricados principalmente con silicio, un semiconductor que permite el movimiento de electrones al recibir la luz. También intervienen otros materiales, como el vidrio y los metales, que protegen el panel y conducen la electricidad. La Química estudia las propiedades de estos materiales y cómo hacen posible la transformación de la energía solar en electricidad.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Conexión entre ambas materias</h3>
+          <p>
+            La Física y la Química se complementan porque la Química explica las propiedades del silicio y cómo sus electrones reaccionan al recibir la luz solar. La Física explica cómo ese movimiento de electrones genera una corriente eléctrica mediante el efecto fotovoltaico. Juntas permiten comprender cómo un panel solar transforma la energía de la luz en electricidad.
+          </p>
+        </div>
+      </div>
+
+      <div class="science-image">
+        <h3>Imagen explicativa del fenómeno</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+      </div>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+
+      <p>
+        Las fuentes deben ser académicas, educativas o institucionales.
+        No se debe escribir únicamente “Google” o “internet”.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Link académico</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Fuente 1 La energía solar y su potencial para ayudar a reducir el calentamiento global</td>
+            <td>Autor o institución National Geographic</td>
+            <td>Año o s.f. 2022</td>
+            <td><a href="https://www.nationalgeographicla.com/medio-ambiente/2022/04/la-energia-solar-y-su-potencial-para-ayudar-a-reducir-el-calentamiento-global?utm_source" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="concepto">
+      <h2>Efecto fotovoltaico: generación de electricidad por acción de la luz.</h2>
+
+      <div class="keyword">
+        <strong>Efecto fotovoltaico:</strong>
+        generación de electricidad por acción de
+
+la luz.
+      </div>
+
+      <button onclick="mostrarExplicacion()">Mostrar explicación sencilla</button>
+
+      <div id="extra-info" class="answer">
+        <p>
+          Aprendí que los paneles solares convierten la energía de la luz del Sol en electricidad gracias a las propiedades del silicio. Este tema demuestra que la Física y la Química trabajan juntas para explicar cómo funcionan las tecnologías que aprovechan las energías renovables.
+        </p>
+      </div>
+    </section>
+
+    <section id="reflexion">
+      <h2>Decisión personal y dificultad presentada</h2>
+
+      <div class="reflection">
+        <div class="card">
+          <h3>Elegí este tema por su importancia en las energías renovables</h3>
+          <p>
+            Decidí elegir el tema de los paneles solares porque es una tecnología que ayuda a producir electricidad de forma limpia y renovable. Además, organicé la información para explicar de manera sencilla cómo la Física y la Química intervienen en su funcionamiento.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Dificultad o duda surgida</h3>
+          <p>
+            Una de las principales dificultades fue comprender cómo la luz solar provoca el movimiento de los electrones en el silicio para generar electricidad. También fue un reto organizar la información de forma clara y sencilla para que el contenido fuera fácil de entender.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | 2do BGU</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
